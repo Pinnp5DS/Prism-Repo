@@ -1,0 +1,43 @@
+{
+Store Name = Prism Repo
+Certificate = by prism
+Sileo Canary = true
+Online = true
+}
+
+{
+file = Prism.bin
+name = Prism
+version = 1.0.1
+}
+
+{
+file = Prism-Canary.bin
+name = Prism Canary
+version = 1.1.0
+}
+
+{
+file = Sileo-Canary.bin
+name = Sileo Canary
+version = 1.0.0
+}
+
+{
+file = TinyC.bin
+name = TinyC
+version = 1.0.0
+}
+
+{
+file = WinterBoard.bin
+name = WinterBoard for Aurora
+version = 1.0.0
+}
+
+{
+file = snake.bin
+name = snake
+description = La première app de ce store...
+version = 1.0.0
+}
