@@ -9,7 +9,8 @@ key = k9M#p2vL8xQ4nR7wT3yB6zJ1cF5hG0sD
 {
 file = Prism.bin
 name = Prism
-version = 1.0.2
+version = 1.0.3
+description = 1.0.3 fix a bug and fix Prism
 }
 
 {
