@@ -47,5 +47,5 @@ version = 1.0.0
 {
 file = STARTLIGHT.BIN
 name = STARTLIGHT
-version = 1.0.1
+version = 1.0.2
 }
