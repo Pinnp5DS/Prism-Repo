@@ -45,7 +45,14 @@ version = 1.0.0
 }
 
 {
-file = STARTLIGHT.BIN
+file = STARLIGHT.BIN
 name = STARTLIGHT
 version = 1.0.2
+}
+
+{
+file = RETRODECK.BIN
+name = retrodeck
+version = 1.0.0
+description = Emulator nes on beta (and GB / GBA / DS / 3DS ...)
 }
