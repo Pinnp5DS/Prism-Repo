@@ -43,3 +43,9 @@ name = snake
 description = La première app de ce store...
 version = 1.0.0
 }
+
+{
+file = STARTLIGHT.BIN
+name = STARTLIGHT
+version = 1.0.1
+}
